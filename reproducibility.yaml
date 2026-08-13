@@ -1,0 +1,19 @@
+# Scope of publicly supplied configuration
+public_materials:
+  configuration_files: true
+  experimental_parameters: true
+  statistical_parameters: true
+
+not_redistributed:
+  complete_source_code: true
+  benchmark_datasets: true
+  frame_sampling_lists: true
+  extracted_fau_outputs: true
+  complete_fau_mask_implementation: true
+  model_checkpoints: true
+
+reason:
+  "Third-party copyright/licensing, dataset-access restrictions, and study-specific implementation materials."
+
+important:
+  random_seed: "Not stated in manuscript; insert the actual recorded seed rather than guessing."

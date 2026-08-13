@@ -1,0 +1,31 @@
+# Training configuration reported in the manuscript
+training:
+  optimizer: Adam
+  learning_rate: 0.0001
+  weight_decay: 0.00001
+  batch_size: 32
+  epochs: 100
+  loss_function: Binary Cross Entropy
+  scheduler:
+    type: Reduce-on-Plateau
+    factor: 0.1
+    patience_epochs: 5
+    monitored_quantity: validation_performance
+  early_stopping:
+    enabled: true
+    patience_epochs: 10
+  augmentation:
+    horizontal_flip_probability: 0.5
+    random_resized_crop: true
+    color_jitter:
+      brightness: 0.2
+      contrast: 0.2
+      saturation: 0.2
+    gaussian_blur_probability: 0.2
+    test_time_augmentation: false
+  pretrained_initialization:
+    cnn: ImageNet
+    vit: "publicly available ImageNet pretrained checkpoint"
+  random_seed:
+    value: null
+    note: "Insert the actual experimental seed if recorded; it is not specified in the manuscript."

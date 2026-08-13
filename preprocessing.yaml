@@ -1,0 +1,20 @@
+# Preprocessing and FAU-mask configuration
+preprocessing:
+  face_detector: MTCNN
+  input_resolution: [224, 224]
+  discard_failed_face_detection: true
+  frame_selection:
+    method: SSIM
+    threshold: 0.8
+  face_alignment: true
+  fau_extractor: OpenFace 2.0
+  fau_count: 17
+  fau_regions: [eyebrows, eyes, nose, cheeks, mouth]
+  fau_mask:
+    type: binary
+    patch_overlap_threshold: 0.30
+    multiple_fau_overlap: active
+  sequence_length: 20
+  testing_augmentation: false
+  exact_normalization_values: null
+  note: "Exact normalization statistics are not specified in the manuscript."

@@ -1,0 +1,15 @@
+# Software environment reported in the manuscript
+environment:
+  python: "3.11"
+  pytorch: "2.2"
+  torchvision: "0.17"
+  cuda: "12.2"
+  cudnn: "9.0"
+  opencv: "4.9"
+  openface: "2.2.0"
+  mtcnn: "0.1.0"
+  hardware:
+    gpu: null
+    cpu: null
+    ram: null
+    note: "Exact hardware specifications are not stated in the manuscript."

@@ -1,0 +1,24 @@
+# Proposed FAU-Guided Hybrid Transformer
+model:
+  face_detector: MTCNN
+  input_resolution: [224, 224]
+  fau_extractor: OpenFace 2.0
+  number_of_faus: 17
+  cnn_backbone: ResNet50
+  cnn_feature_dimension: 2048
+  vit_patch_size: [16, 16]
+  vit_embedding_dimension: 768
+  vit_layers: 12
+  attention_heads: 12
+  attention_dimension_per_head: 64
+  mlp_hidden_dimension: 3072
+  activation: GELU
+  layer_normalization: Pre-LN
+  vit_dropout: 0.1
+  attention_dropout: 0.1
+  lstm_layers: 2
+  lstm_hidden_units: 256
+  temporal_sequence_length: 20
+  model_dropout: 0.3
+  output_classes: 2
+  output_classes_names: [real, attack]

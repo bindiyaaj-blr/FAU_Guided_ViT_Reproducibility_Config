@@ -1,0 +1,9 @@
+# Ablation variants
+ablation:
+  V1: "CNN-only"
+  V2: "CNN + LSTM"
+  V3: "ViT-only"
+  V4: "CNN + ViT"
+  V5: "CNN + ViT + FAU-guided attention"
+  V6: "CNN + ViT + LSTM without FAU-guided attention"
+  proposed: "Full FAU-guided hybrid transformer with temporal LSTM"

@@ -1,0 +1,48 @@
+# Dataset protocols documented in the manuscript
+datasets:
+  FaceForensics++:
+    qualities: [HQ, LQ]
+    manipulations: [DF, FS, F2F, NT]
+    train_percent: 60
+    validation_percent: 20
+    test_percent: 20
+    split: "Stratified 5-fold cross-validation"
+    identity_constraint: "Same video identity not shared across train and test folds"
+
+  Celeb-DF:
+    train_percent: 60
+    validation_percent: 20
+    test_percent: 20
+    split: "Subject-disjoint 5-fold cross-validation"
+
+  DFDC:
+    train_percent: 60
+    validation_percent: 20
+    test_percent: 20
+    split: "Stratified 5-fold cross-validation"
+    class_distribution: preserved
+
+  WildDeepfake:
+    split: null
+    note: "Exact split definition is not specified in the manuscript."
+
+  OULU-NPU:
+    protocols: [1, 2, 3, 4]
+    train: "Official Protocol Training Set"
+    validation: "Development Set"
+    test: "Protocol Test Set"
+    split: "Official OULU split"
+
+  Replay-Attack:
+    train: "Official Training Set"
+    validation: "Development Set"
+    test: "Official Test Set"
+    split: "Public benchmark protocol"
+
+  SiW:
+    split: "Predefined subject-disjoint benchmark protocol"
+
+restricted_materials:
+  datasets: true
+  split_identifier_files: true
+  frame_identifier_lists: true

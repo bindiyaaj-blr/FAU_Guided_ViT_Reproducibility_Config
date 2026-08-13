@@ -1,0 +1,11 @@
+# Frame sampling
+frame_sampling:
+  method: SSIM
+  threshold: 0.8
+  redundant_frame_rule: "Exclude frames with similarity greater than threshold relative to previously selected frames."
+  sequence_length: 20
+  same_strategy_for_baselines: true
+  failed_face_detection:
+    discard: true
+    reported_exclusion: "<1% of frames"
+  frame_lists_public: false

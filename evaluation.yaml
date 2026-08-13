@@ -1,0 +1,21 @@
+# Evaluation and statistics
+evaluation:
+  primary_metrics: [Accuracy, AUC]
+  pad_metrics: [APCER, BPCER, ACER, HTER, FAR, FRR]
+  cross_validation:
+    folds: 5
+    reporting: "mean ± standard deviation"
+  confidence_interval:
+    confidence_level: 0.95
+    distribution: Student_t
+    n: 5
+    degrees_of_freedom: 4
+    t_critical: 2.776
+    formula: "mean ± 2.776 * SD / sqrt(5)"
+    rounding: "two decimal places, standard decimal rounding (half-up)"
+  significance:
+    test: "paired two-sided t-test"
+    multiple_comparison_correction: false
+  fold_reuse: true
+  stratified_sampling: true
+  identity_disjoint_when_available: true
